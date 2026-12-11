@@ -143,8 +143,8 @@ importers:
         specifier: ^3.2.0
         version: 3.2.0
       anthus-footer:
-        specifier: github:AnthusAI/anthus-footer#feature/shared-anthus-footer
-        version: https://codeload.github.com/AnthusAI/anthus-footer/tar.gz/a5a4aeb43d3edf082e9fe60f85dc642fbd0a9a51(react@18.3.1)
+        specifier: git+https://github.com/AnthusAI/anthus-footer.git#main
+        version: https://codeload.github.com/AnthusAI/anthus-footer/tar.gz/8a63fb52ba5f63947d7139f332f19873ddef76f6(react@18.3.1)
       boolbase:
         specifier: ^1.0.0
         version: 1.0.0
@@ -4969,9 +4969,9 @@ packages:
     resolution: {integrity: sha512-4Dj6M28JB+oAH8kFkTLUo+a2jwOFkuqb3yucU0CANcRRUbxS0cP0nZYCGjcc3BNXwRIsUVmDGgzawme7zvJHvg==}
     engines: {node: '>=12'}
 
-  anthus-footer@https://codeload.github.com/AnthusAI/anthus-footer/tar.gz/a5a4aeb43d3edf082e9fe60f85dc642fbd0a9a51:
-    resolution: {tarball: https://codeload.github.com/AnthusAI/anthus-footer/tar.gz/a5a4aeb43d3edf082e9fe60f85dc642fbd0a9a51}
-    version: 0.1.0
+  anthus-footer@https://codeload.github.com/AnthusAI/anthus-footer/tar.gz/8a63fb52ba5f63947d7139f332f19873ddef76f6:
+    resolution: {tarball: https://codeload.github.com/AnthusAI/anthus-footer/tar.gz/8a63fb52ba5f63947d7139f332f19873ddef76f6}
+    version: 0.3.0
     peerDependencies:
       react: '>=18'
 
@@ -18749,7 +18749,7 @@ snapshots:
 
   ansi-styles@6.2.3: {}
 
-  anthus-footer@https://codeload.github.com/AnthusAI/anthus-footer/tar.gz/a5a4aeb43d3edf082e9fe60f85dc642fbd0a9a51(react@18.3.1):
+  anthus-footer@https://codeload.github.com/AnthusAI/anthus-footer/tar.gz/8a63fb52ba5f63947d7139f332f19873ddef76f6(react@18.3.1):
     dependencies:
       react: 18.3.1
 
